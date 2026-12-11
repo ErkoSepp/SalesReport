@@ -1,5 +1,5 @@
 # SalesReport
-This is a demo project with artificial data!
+This is a demo project with artificial data!!
 
 Project is based on data of one company that sells different products in different countries. All the files with data are downloadable from repository and need Power Bi desktop version to open them.
 
